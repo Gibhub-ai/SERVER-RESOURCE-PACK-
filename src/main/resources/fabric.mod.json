@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "packwarn",
+  "version": "1.0.0",
+  "name": "Pack Warn",
+  "environment": "*",
+  "entrypoints": { "main": ["packwarn.PackWarn"] },
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.4", "fabric-api": "*" }
+}
