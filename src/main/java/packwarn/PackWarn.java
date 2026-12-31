@@ -36,9 +36,9 @@ public class PackWarn implements ModInitializer {
         ServerPlayConnectionEvents.JOIN.register((handler, sender, server) -> {
             waiting.put(handler.player.getUUID(), seconds * 20);
             handler.player.sendSystemMessage(Component.literal(
-                    "WARNING: A resource pack will install in " + seconds
-                    + " seconds. Leave the server now if you don't want it.")
-                    .withStyle(ChatFormatting.RED, ChatFormatting.BOLD));
+            "Can't load server? You have " + seconds + " seconds: Disconnect, click the server, "
+            + "Edit, set Server Resource Packs to Disabled, then join again.")
+            .withStyle(ChatFormatting.RED, ChatFormatting.BOLD));
         });
 
         ServerPlayConnectionEvents.DISCONNECT.register((handler, server) ->
